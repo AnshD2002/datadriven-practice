@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ansh_d), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Crowded Doorstep](./practice/python/the-crowded-doorstep) | Python | Medium | 2026-12-24 |
 | [The Quiet Months](./practice/sql/the-quiet-months) | SQL | Hard | 2026-12-24 |
 | [First Contact](./practice/sql/first-contact) | SQL | Hard | 2026-12-23 |
 | [The Highest Draw](./practice/python/the-highest-draw) | Python | Medium | 2026-12-22 |
