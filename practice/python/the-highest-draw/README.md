@@ -1,6 +1,6 @@
 # The Highest Draw
 
-*Every printed digit counts toward the prize.*
+*The winning number arrived scrambled*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_highest_draw)
 
