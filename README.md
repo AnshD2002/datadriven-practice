@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ansh_d), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Quiet Shelf](./practice/sql/the-quiet-shelf) | SQL | Hard | 2026-12-26 |
 | [The Long Way Up](./practice/python/the-long-way-up) | Python | Medium | 2026-12-26 |
 | [The Crowded Doorstep](./practice/python/the-crowded-doorstep) | Python | Medium | 2026-12-24 |
 | [The Quiet Months](./practice/sql/the-quiet-months) | SQL | Hard | 2026-12-24 |
