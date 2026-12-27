@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ansh_d), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Splitting the Load](./practice/sql/splitting-the-load) | SQL | Hard | 2026-12-27 |
 | [Beginner's Luck](./practice/sql/beginner-s-luck) | SQL | Medium | 2026-12-27 |
 | [Everyone Who Answered](./practice/sql/everyone-who-answered) | SQL | Hard | 2026-12-27 |
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-12-27 |
