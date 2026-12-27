@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ansh_d), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Back From the Brink](./practice/sql/back-from-the-brink) | SQL | Medium | 2026-12-27 |
 | [Splitting the Load](./practice/sql/splitting-the-load) | SQL | Hard | 2026-12-27 |
 | [Beginner's Luck](./practice/sql/beginner-s-luck) | SQL | Medium | 2026-12-27 |
 | [Everyone Who Answered](./practice/sql/everyone-who-answered) | SQL | Hard | 2026-12-27 |
