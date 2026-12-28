@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ansh_d), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Infection Spread](./practice/python/the-infection-spread) | Python | Hard | 2026-12-28 |
 | [Second in Line](./practice/python/second-in-line) | Python | Easy | 2026-12-28 |
 | [Raise Season](./practice/sql/raise-season) | SQL | Medium | 2026-12-28 |
 | [The Long Tail](./practice/spark/the-long-tail) | Spark | Medium | 2026-12-27 |
