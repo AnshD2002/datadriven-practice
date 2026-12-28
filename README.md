@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ansh_d), committed here as
 | [Beginner's Luck](./practice/sql/beginner-s-luck) | SQL | Medium | 2026-12-27 |
 | [Everyone Who Answered](./practice/sql/everyone-who-answered) | SQL | Hard | 2026-12-27 |
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-12-27 |
-| [The Quiet Shelf](./practice/sql/the-quiet-shelf) | SQL | Hard | 2026-12-26 |
+| [The Quiet Shelf](./practice/sql/the-quiet-shelf) | SQL | Easy | 2026-12-26 |
 | [The Long Way Up](./practice/python/the-long-way-up) | Python | Easy | 2026-12-26 |
 | [The Crowded Doorstep](./practice/python/the-crowded-doorstep) | Python | Hard | 2026-12-24 |
 | [The Quiet Months](./practice/sql/the-quiet-months) | SQL | Hard | 2026-12-24 |
