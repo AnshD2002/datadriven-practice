@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ansh_d), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Night After Night](./practice/sql/night-after-night) | SQL | Medium | 2026-12-30 |
 | [Loved or Sold](./practice/spark/loved-or-sold) | Spark | Easy | 2026-12-28 |
 | [The Infection Spread](./practice/python/the-infection-spread) | Python | Hard | 2026-12-28 |
 | [Second in Line](./practice/python/second-in-line) | Python | Easy | 2026-12-28 |
