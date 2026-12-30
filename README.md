@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ansh_d), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-12-30 |
 | [What the Ledger Remembers](./practice/python/what-the-ledger-remembers) | Python | Easy | 2026-12-30 |
 | [Night After Night](./practice/sql/night-after-night) | SQL | Medium | 2026-12-30 |
 | [Loved or Sold](./practice/spark/loved-or-sold) | Spark | Easy | 2026-12-28 |
