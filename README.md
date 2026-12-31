@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/ansh_d), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Can't Stay Away](./practice/spark/can-t-stay-away) | Spark | Medium | 2026-12-31 |
 | [Where the Week Begins](./practice/python/where-the-week-begins) | Python | Hard | 2026-12-31 |
 | [North of the Line](./practice/sql/north-of-the-line) | SQL | Medium | 2026-12-31 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-12-30 |
